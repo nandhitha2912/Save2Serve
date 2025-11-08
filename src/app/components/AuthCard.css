@@ -1,0 +1,46 @@
+
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0fdf4;
+  padding: 1rem;
+  font-family: sans-serif;
+}
+
+.auth-card {
+  position: relative;
+  width: 100%;
+  max-width: 28rem; 
+}
+
+.auth-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; 
+  padding: 2rem 2.5rem; 
+  background-color: #ffffff;
+  border-radius: 1rem; 
+  box-shadow: 0 10px 25px -5px rgb(0 0 0 / 0.1),
+    0 8px 10px -6px rgb(0 0 0 / 0.1);
+  width: 100%;
+}
+
+.logo-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.5rem; 
+}
+
+.logo-icon {
+  color: #16a34a; 
+}
+
+.auth-title {
+  font-size: 1.875rem; 
+  font-weight: 700;
+  text-align: center;
+  color: #14532d; 
+}
